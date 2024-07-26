@@ -64,3 +64,17 @@
 
 ### Merge
 * 다른 Branch의 내용을 현재 Branch로 가져와 **합치는 작업**을 의미합니다.
+
+<br />
+
+## Git 작동 구조
+
+<p align="center">
+  <img src = "https://github.com/user-attachments/assets/7ebce074-daf4-478a-82f6-bb55df43b497">
+</p>
+
+> 다시 그림을 보며 정리하면 아래와 같습니다.
+
+### 1. 내가 작업한것을(로컬저장소)
+### 2. 원격저장소로 밀어내거나(push)
+### 3. 원격저장소에서 최신 형상을 내 작업공간으로(로컬저장소) 당겨온다(pull)
