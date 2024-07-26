@@ -1,9 +1,9 @@
 <p align="center">
-  <img src = "https://github.com/user-attachments/assets/de61fb6d-1e57-4c2f-bb74-5266042a0661" width="30%" height="50%">
+  <img src = "https://github.com/user-attachments/assets/de61fb6d-1e57-4c2f-bb74-5266042a0661" width="50%" height="30%">
 </p>
 
-# 코딩 컨벤션은 무엇인가요?
-* **코딩 컨벤션**은 소프트웨어 개발에서 **코드를 작성하는 방식**과 **코드의 구조를 표준화하는 규칙**들의 집합을 말합니다.
+# Git이란 무엇인가요?
+* **Git**이란 
 * 이러한 규칙들은 개발자들이 코드를 **일관성**있고 **가독성** 좋게 작성할 수 있도록 도와주며, **협업을 용이**하게 합니다.
 
 <br/><br/>
