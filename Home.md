@@ -1,5 +1,5 @@
 <p align="center">
-  <img src = "https://github.com/user-attachments/assets/de61fb6d-1e57-4c2f-bb74-5266042a0661" width="50%" height="30%">
+  <img src = "https://github.com/user-attachments/assets/de61fb6d-1e57-4c2f-bb74-5266042a0661" width="30%" height="30%">
 </p>
 
 # Git이란 무엇인가요?
