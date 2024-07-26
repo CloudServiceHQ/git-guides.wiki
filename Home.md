@@ -1,5 +1,5 @@
 <p align="center">
-  <img src = "https://github.com/user-attachments/assets/de61fb6d-1e57-4c2f-bb74-5266042a0661" width="30%" height="30%">
+  <img src = "https://github.com/user-attachments/assets/de61fb6d-1e57-4c2f-bb74-5266042a0661" width="30%" height="50%">
 </p>
 
 # 코딩 컨벤션은 무엇인가요?
