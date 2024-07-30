@@ -181,9 +181,11 @@ $ git switch -c [branch name]
 $ git checkout -b [branch name]
 
 
-🔰 # 현재 브랜치에서 다른 브랜치를 merge
+🔰 # 현재 브랜치에서 다른 브랜치를 merge 또는 rebase
 $ git merge [branch name]
+$ git rebase [branch name]
 ```
+> 클라우드 서비스 본부는 프로젝트에 따라 `merge` 또는 `rebase`로 소스 코드를 병합하고 있습니다.
 
 <br/>
 
