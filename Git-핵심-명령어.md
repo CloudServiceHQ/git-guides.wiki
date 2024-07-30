@@ -234,3 +234,21 @@ $ git show [태그이름]  # 특정 태그 조회
 $ git show-ref --tags  # 해쉬값과 태그 조회
 ```
 
+<br/>
+
+## git blame
+```bash
+# git 프로젝트에서 어떤 코드를 누가 수정했는지, 어떤 commit으로 수정이 되었는지 궁금할 때
+
+# 🔰 해당 파일에 대한 모든 수정 내역
+$ git blame <파일명>
+
+# 🔰 author name과 timestamp는 출력하지 않음.
+$ git blame -s <파일명>
+
+# 🔰 description과 수정사항을 보여줌
+$ git show <커밋번호>
+
+# 🔰 파일내용을 start부터 end 라인까지의 수정 내역만 보여줌
+$ git blame -L <start,end> <파일명>
+```
