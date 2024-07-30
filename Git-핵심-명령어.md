@@ -149,3 +149,88 @@ $ git diff test origin/test # 브랜치 이름이 test일 경우 예시
 🔰 # 원격저장소 삭제(끊기)
 $ git remote remove origin
 ```
+
+<br/>
+
+## 저장소 파일 삭제
+```bash
+🔰 # 로컬저장소 원격저장소 둘다 파일 삭제
+$ git rm [filename]    
+
+🔰 # 원격저장소 파일만 삭제. 로컬저장소 파일은 냅둠
+$ git rm --cached [filename]
+```
+
+<br/>
+
+## git branch
+```bash
+🔰 # 브랜치 확인
+$ git branch               
+
+🔰 # 브랜치 추가 / 삭제
+$ git branch [branch name]  
+$ git branch -d [branch name] # -delete
+
+🔰 # 브랜치로 이동
+$ git switch [branch name]
+$ git checkout [branch name]
+
+🔰 # 브랜치 추가하고 바로 이동
+$ git switch -c [branch name]
+$ git checkout -b [branch name]
+
+
+🔰 # 현재 브랜치에서 다른 브랜치를 merge
+$ git merge [branch name]
+```
+
+<br/>
+
+## git cherry-pick
+```bash
+🔰 # 만일 내가 X 브랜치에 있고
+   # 브랜치 Y의 커밋 중 76ae30ef와 13af32cc만 골라 현재 브랜치인 X에 적용하고 싶을때
+$ git cherry-pick 76ae30ef 13af32cc
+```
+
+<br/>
+
+## git stash
+```bash
+🔰 # staged, modified 상태의 파일을 저장
+$ git stash     
+
+🔰 # stash로 저장한 리스트를 출력
+$ git stash list         
+
+🔰 # 가장 최근에 저장한 stash를 반영
+$ git stash apply      
+$ git stash apply stash@{1}  # 지정한 stash를 반영
+
+🔰 # 지정한 stash를 삭제
+$ git stash drop stash@{1}
+
+🔰 # stash를 반영하고 자동 삭제
+$ git stash pop
+```
+
+<br/>
+
+## git tag
+- **light weight 태그** : 단순 커밋 태그용. 커밋을 바로 가리킴
+- **annotated 태그** : 태그 메세지도 첨부할 수 있어 자체 해시값을 가짐. ^{}이 커밋을 가리킴
+```bash
+🔰 # 태그 추가
+$ git tag [태그이름]           
+$ git tag [태그이름] [커밋번호]  # 특정 해쉬에 태그 추가
+$ git tag -a [태그이름] [커밋번호] # 특정 해쉬에 annotated 태그 추가
+
+
+🔰 # 태그 조회
+$ git tag
+$ git tag -l 'v1.*'  # 와일드카드 패턴으로 검색조회
+$ git show [태그이름]  # 특정 태그 조회
+$ git show-ref --tags  # 해쉬값과 태그 조회
+```
+
