@@ -101,3 +101,51 @@ $ git diff [이전커밋 id] [이후커밋 id] # 커밋 비교
 | git log --oneline --graph --all --decorate | 모든 branch들을 보고 싶을 때 사용하는 명령어|
 | git log --oneline -n7 | 내 branch의 최신 commit을 7개만 보고 싶을 때 사용|
 
+
+<br/>
+
+## 원격 저장소
+```bash
+🔰 # 원격 저장소에 연결
+$ git remote add origin [github 레포지 주소]
+
+🔰 # 옵션 종류 보기
+$ git remote --help
+
+🔰 # 추가한 원격저장소의 목록 확인 
+$ git remote
+$ git remote -v # 상세히
+
+🔰 # 특정 원격 저장소의 정보를 확인할 수 있다.
+$ git remote show 이름
+
+🔰 # 원격저장소 이름 변경
+$ git remote rename 기존이름 변경할이름
+
+🔰 # 원격저장소를 제거
+$ git remote rm 이름
+```
+```bash
+🔰 # 지역 저장소의 커밋을 맨 처음 원격 저장소에 올리는 경우
+$ git push -u origin master
+
+🔰 # -u로 등록한 후에 지역 저장소의 커밋을 원격 저장소에 올리는 경우(업로드)
+$ git push
+$ git push origin master
+
+
+🔰 # 원격 저장소의 커밋을 지역 저장소로 가져옴
+$ git pull origin master
+
+🔰 # 원격 저장소 복제하기
+$ git clone [원격 저장소 주소]
+
+🔰 # 원격 저장소의 커밋을 가져오기만 하고 merge하지 않는다
+$ git fetch
+# 이후엔 diff 로 비교
+$ git diff test origin/test # 브랜치 이름이 test일 경우 예시
+
+
+🔰 # 원격저장소 삭제(끊기)
+$ git remote remove origin
+```
