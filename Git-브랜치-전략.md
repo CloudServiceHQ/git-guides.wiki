@@ -166,7 +166,7 @@
 <br/>
 
 ## 브랜치 목적에 따라 `Prefix` 지정
-### ✨ 기능
+### 기능
 - 새로운 기능을 개발할 때 사용한다.
 - `Prefix`를 `feature/`로 지정한다.
 
@@ -177,7 +177,7 @@ feature/login-page
 
 <br />
 
-### 🐞 버그 수정
+### 버그 수정
 - 코드의 버그를 수정할 때 사용한다.
 - `Prefix`를 `bugfix/`로 지정한다.
 
@@ -187,4 +187,24 @@ bugfix/axios-config
 ```  
 
 <br />
+
 ### 핫픽스 브랜치(hotfix branch)
+- **배포한 버전에서 긴급하게 수정**할 필요가 있을 때 사용한다.
+- `Prefix`를 `hotfix/`로 지정한다.
+
+_좋은 예_
+```java
+hotfix/null-exception-handling
+```  
+
+<br />
+
+### 릴리즈 브랜치(release branch)
+- 새로운 **제품을 배포**하고자 할 때 사용한다.
+- `Prefix`를 `release/`로 지정한다.
+
+
+_좋은 예_
+```java
+release/v1.0.1
+```  
