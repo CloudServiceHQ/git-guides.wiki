@@ -22,5 +22,10 @@
 > Git-Flow를 가장 잘 나타내고 있는 대표 이미지입니다.
 - 기본적인 가지의 이름은 아래의 5가지로 구분하곤 합니다.
 - **feature > develop > release > hotfix > master**
+- 5가지 중, **항시 유지되는 메인 브랜치 master, develop** 2가지와 **merge가 되면 사라지는 보조 브랜치 feature, release, hotfix** 3가지로 구성됩니다.
 
+<br/>
 
+## Git-Flow 브랜치 구조
+![image](https://github.com/user-attachments/assets/ef998e68-883f-427e-925b-fd9e74c7b8b8)
+- **master** : 라이브 서버에 제품으로 **출시**되는 브랜치
