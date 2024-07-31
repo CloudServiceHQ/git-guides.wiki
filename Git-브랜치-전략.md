@@ -73,7 +73,7 @@
       feature/commonbuttoncomponent
 
       // 언더 스코어 사용
-      feature/common_button_component
+      feature/common_button-component
 
       // 의미를 알 수 없음
       feature/branch-v1
