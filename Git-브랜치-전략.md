@@ -51,46 +51,46 @@
 
 ![image](https://github.com/user-attachments/assets/ae08a211-6a93-4941-9f68-83d0cfce179a)
 
-  - **가지가 뻗어나오는 곳** : develop
-  - **뻗어나갔던 가지가 다시 합쳐지는 곳** : develop
-  - **이름 설정**
-    - `feature/` + [기능명], ✨**반드시 feature 브랜치명의 prefix는 `feature/`로 시작**해야합니다.
-    - feature 브랜치명은 ✨**소문자를 사용**하여 작성합니다.
-    - 단어별 구분을 위해 ✨**하이픈(`-`)을 사용**합니다. 언더스코어(`_`)를 섞지 않습니다.
-    - 전혀 ✨ **의미를 알 수 없는 브랜치명은 사용하지 않습니다.**
-    - 개발자 본인만 인지하고 있는 축약어라면 사용하지 않고, ✨**가능한 풀네임을 사용**합니다.
-    - `master`, `develop`, `release-*`, `hotfix-*`와 같은 이름은 사용할 수 없습니다.
+- **가지가 뻗어나오는 곳** : develop
+- **뻗어나갔던 가지가 다시 합쳐지는 곳** : develop
+- **이름 설정**
+  - `feature/` + [기능명], ✨**반드시 feature 브랜치명의 prefix는 `feature/`로 시작**해야합니다.
+  - feature 브랜치명은 ✨**소문자를 사용**하여 작성합니다.
+  - 단어별 구분을 위해 ✨**하이픈(`-`)을 사용**합니다. 언더스코어(`_`)를 섞지 않습니다.
+  - 전혀 ✨ **의미를 알 수 없는 브랜치명은 사용하지 않습니다.**
+  - 개발자 본인만 인지하고 있는 축약어라면 사용하지 않고, ✨**가능한 풀네임을 사용**합니다.
+  - `master`, `develop`, `release-*`, `hotfix-*`와 같은 이름은 사용할 수 없습니다.
 
-       _나쁜 예_
-       ```java
-       // 잘못된 prefix
-       Feature/common-button-component
+     _나쁜 예_
+     ```java
+     // 잘못된 prefix
+     Feature/common-button-component
 
-       // 대문자 사용
-       feature/Common-Button-Component
+     // 대문자 사용
+     feature/Common-Button-Component
 
-      // 단어별 구분 X
-      feature/commonbuttoncomponent
+     // 단어별 구분 X
+     feature/commonbuttoncomponent
 
-      // 언더 스코어 사용
-      feature/common_button-component
+     // 언더 스코어 사용
+     feature/common_button-component
 
-      // 의미를 알 수 없음
-      feature/branch-v1
-      feature/temp
+     // 의미를 알 수 없음
+     feature/branch-v1
+     feature/temp
 
-      // 축약 
-      feature/tbl-compo
-      ```  
+     // 축약 
+     feature/tbl-compo
+     ```  
 
        _좋은 예_
        ```java
        feature/common-button-component
        feature/table-component
       ```  
-  - **새로운 기능을 추가할 때 주로 사용하는 가지**입니다.
-  - **develop 브랜치에는 기존에 잘 작동하는 개발코드**가 담겨있으며, **보조 브랜치는 새로 변경될 개발코드를 분리하고 각각 보존하는 역할**을 합니다.
-  - 즉, 보조 브랜치는 **기능을 다 완성할 때까지 유지하고, 다 완성되면 develop 브랜치로 merge 하고 결과가 좋지 못하면 버리는 방향**을 취합니다.
+> 📌 **새로운 기능을 추가할 때 주로 사용하는 가지**입니다.  
+  📌 **develop 브랜치에는 기존에 잘 작동하는 개발코드**가 담겨있으며, **보조 브랜치는 새로 변경될 개발코드를 분리하고 각각 보존하는 역할**을 합니다.  
+  📌 즉, 보조 브랜치는 **기능을 다 완성할 때까지 유지하고, 다 완성되면 develop 브랜치로 merge 하고 결과가 좋지 못하면 버리는 방향**을 취합니다.  
 
 ### 릴리즈 브랜치(release branch)
 - **릴리즈 브랜치**는 **배포를 위한 최종적인 버그 수정** 등의 개발을 **수행**하는 브랜치를 말합니다.
@@ -102,10 +102,10 @@
 - **뻗어나갔던 가지가 다시 합쳐지는 곳** : develop, master
 - **이름 설정** : release-*
 - 새로운 **제품을 배포**하고자 할 때 사용하는 가지입니다.
-- develop 브랜치에 버전에 포함되는 기능이 merge 되었다면 QA를 위해 develop 브랜치에서부터 release 브랜치를 생성합니다.
-- **배포가 가능한 상태가 되면 master 브랜치로 병합**시키고, **출시된 master 브랜치에 버전 태그(ex. v1.0, v0.2)를 추가**합니다.
-- release 브랜치에서 기능을 점검하여 발견한 버그 수정 사항은 develop 브랜치에도 적용해줘야 합니다.
-- 그러므로 배포 완료 후 develop 브랜치에 대해서도 merge 작업을 수행해야 합니다.
+> 📌 develop 브랜치에 버전에 포함되는 기능이 merge 되었다면 QA를 위해 develop 브랜치에서부터 release 브랜치를 생성합니다.  
+  📌 **배포가 가능한 상태가 되면 master 브랜치로 병합**시키고, **출시된 master 브랜치에 버전 태그(ex. v1.0, v0.2)를 추가**합니다.  
+  📌 release 브랜치에서 기능을 점검하여 발견한 버그 수정 사항은 develop 브랜치에도 적용해줘야 합니다.  
+  📌 그러므로 배포 완료 후 develop 브랜치에 대해서도 merge 작업을 수행해야 합니다.  
 
 ### 핫픽스 브랜치(hotfix branch)
 - **핫픽스 브랜치**는 **배포한 버전에서 긴급하게 수정**할 필요가 있을 때 master 브랜치에서 분리하는 브랜치를 말합니다.
@@ -117,3 +117,5 @@
 - **이름 설정** : hotfix-*
 - 제품에서 버그가 발생했을 경우에는 처리를 위해 이 가지로 해당 정보들을 모아줍니다. 
 - 버그에 대한 수정이 완료된 후에는 develop, master에 곧장 반영해주며 tag를 통해 관련 정보를 기록해둡니다.
+  > 버그를 잡는 사람이 일하는 동안에도 다른 사람들은 develop 브랜치에서 하던 일을 계속 할 수 있습니다.
+    이 때 만든 hotfix 브랜치에서의 변경 사항은 develop 브랜치에도 merge 하여 문제가 되는 부분을 처리해줘야 합니다.
