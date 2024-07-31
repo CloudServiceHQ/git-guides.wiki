@@ -98,9 +98,11 @@
 ![image](https://github.com/user-attachments/assets/b5ee1d59-c31f-45e2-bd71-60326fa3e7fe)
 
 
-  - **가지가 뻗어나오는 곳** : develop
-  - **뻗어나갔던 가지가 다시 합쳐지는 곳** : develop, master
-  - **이름 설정** : release-*
-  - 새로운 **제품을 배포**하고자 할 때 사용하는 가지입니다.
+- **가지가 뻗어나오는 곳** : develop
+- **뻗어나갔던 가지가 다시 합쳐지는 곳** : develop, master
+- **이름 설정** : release-*
+- 새로운 **제품을 배포**하고자 할 때 사용하는 가지입니다.
 - develop 브랜치에 버전에 포함되는 기능이 merge 되었다면 QA를 위해 develop 브랜치에서부터 release 브랜치를 생성합니다.
 - **배포가 가능한 상태가 되면 master 브랜치로 병합**시키고, **출시된 master 브랜치에 버전 태그(ex. v1.0, v0.2)를 추가**합니다.
+- release 브랜치에서 기능을 점검하여 발견한 버그 수정 사항은 develop 브랜치에도 적용해줘야 합니다.
+- 그러므로 배포 완료 후 develop 브랜치에 대해서도 merge 작업을 수행해야 합니다.
