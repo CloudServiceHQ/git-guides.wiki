@@ -48,9 +48,7 @@
 
 <br/>
 
-### 보조 브랜치
-- 보조 브랜치는 **feature 브랜치**를 말합니다.
-
+### 피처 브랜치(feature branch)
 ![image](https://github.com/user-attachments/assets/ae08a211-6a93-4941-9f68-83d0cfce179a)
 
 - **가지가 뻗어나오는 곳** : develop
