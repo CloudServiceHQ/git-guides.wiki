@@ -142,5 +142,18 @@
 1. 개발자는 **develop 브랜치**로부터 본인이 신규 개발할 기능을 위한 **feature 브랜치**를 생성합니다.
 2. **feature 브랜치**에서 기능을 완성하면 **develop 브랜치**에 merge를 진행하게 됩니다.
 
+<br/>
+
 ### 2. 라이브 서버로 배포
 ![image](https://github.com/user-attachments/assets/99826251-f575-4f55-9ed0-d51b6b8502fc)
+1. feature 브랜치들이 모두 develop 브랜치에 merge 되었다면 QA를 위해 **release 브랜치**를 생성합니다.
+2. release 브랜치를 통해 오류가 확인된다면 release 브랜치 내에서 수정을 진행합니다.
+3. QA와 테스트를 모두 통과했다면, 배포를 위해 **release 브랜치**를 **master 브랜치** 쪽으로 merge 하며,
+4. 만일 release 브랜치 내부에서 오류 수정이 진행되었을 경우 동기화를 위해 **develop 브랜치** 쪽에도 merge를 진행합니다.
+
+<br/>
+
+### 3. 배포 후 관리
+![image](https://github.com/user-attachments/assets/5030e344-cb8f-4e23-a6b3-b514012d5b23)
+1. 만일 배포된 라이브 서버(master)에서 버그가 발생한다면, **hotfix 브랜치**를 생성하여 버그 픽스를 진행합니다.
+2. 그리고 종료된 버그 픽스를 **master**와 **develop** 양 쪽에 merge하여 동기화 시킵니다.
