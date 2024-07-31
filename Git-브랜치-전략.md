@@ -39,3 +39,9 @@
 
 ### 메인 브랜치
 - 메인 브랜치는 **master 브랜치**와 **develop 브랜치** 두 종류를 말합니다.
+
+![image](https://github.com/user-attachments/assets/19f53b4e-8949-4362-abc9-966bed3bbeee)
+
+- master 브랜치는 **배포 가능한 상태**만 관리하는 브랜치
+- develop 브랜치는 **다음에 배포할 것을 개발**하는 브랜치
+- 즉 **develop 브랜치**는 통합 브랜치의 역할을 하며, ✨**평소에는 이 브랜치를 기반으로 개발을 진행**✨합니다.
