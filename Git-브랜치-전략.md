@@ -160,5 +160,5 @@
 
 <br/>
 
-## Git 브랜치 Naming 규칙
+## ✔ Git 브랜치 Naming 규칙
 
