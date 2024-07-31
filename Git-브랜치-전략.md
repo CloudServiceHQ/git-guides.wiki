@@ -28,4 +28,8 @@
 
 ## Git-Flow 브랜치 구조
 ![image](https://github.com/user-attachments/assets/ef998e68-883f-427e-925b-fd9e74c7b8b8)
-- **master** : 라이브 서버에 제품으로 **출시**되는 브랜치
+- **master** : 운영(PROD) 서버에 제품으로 **출시**되는 브랜치
+- **develop** : 다음 출시 버전을 대비하여 **개발**하는 브랜치
+- **feature** : **추가 기능** 개발 브랜치. develop 브랜치에 들어간다.
+- **release** : **다음 버전** 출시를 준비하는 브랜치. develop 브랜치를 release 브랜치로 옮긴 후 QA, 테스트를 진행하고 master 브랜치로 합친다.
+- **hotfix** : master 브랜치에서 발생한 **버그를 수정**하는 브랜치
