@@ -88,4 +88,4 @@
        feature/common-button-component
        feature/table-component
       ```  
-  
+  - **새로운 기능을 추가할 때 주로 사용하는 가지**입니다.
