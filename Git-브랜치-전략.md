@@ -188,7 +188,7 @@ bugfix/axios-config
 
 <br />
 
-### 핫픽스 브랜치(hotfix branch)
+### 핫픽스 브랜치
 - **배포한 버전에서 긴급하게 수정**할 필요가 있을 때 사용한다.
 - `Prefix`를 `hotfix/`로 지정한다.
 
@@ -199,7 +199,7 @@ hotfix/null-exception-handling
 
 <br />
 
-### 릴리즈 브랜치(release branch)
+### 릴리즈 브랜치
 - 새로운 **제품을 배포**하고자 할 때 사용한다.
 - `Prefix`를 `release/`로 지정한다.
 
@@ -207,4 +207,15 @@ hotfix/null-exception-handling
 _좋은 예_
 ```java
 release/v1.0.1
+```  
+
+<br />
+
+### 문서 브랜치
+- 문서를 작성, 업데이트 또는 수정하는 데 사용한다.
+- `Prefix`를 `docs/`로 지정한다.
+
+_좋은 예_
+```java
+docs/git-flow
 ```  
