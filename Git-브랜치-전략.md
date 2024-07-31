@@ -157,3 +157,7 @@
 ![image](https://github.com/user-attachments/assets/5030e344-cb8f-4e23-a6b3-b514012d5b23)
 1. 만일 배포된 라이브 서버(master)에서 버그가 발생한다면, **hotfix 브랜치**를 생성하여 버그 픽스를 진행합니다.
 2. 그리고 종료된 버그 픽스를 **master**와 **develop** 양 쪽에 merge하여 동기화 시킵니다.
+
+<br/>
+
+## Git 브랜치 네이밍
