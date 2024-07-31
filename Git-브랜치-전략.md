@@ -37,7 +37,7 @@
 
 <br/>
 
-### 메인 브랜치
+### 메인 브랜치 (master branch & develop branch)
 - 메인 브랜치는 **master 브랜치**와 **develop 브랜치** 두 종류를 말합니다.
 
 ![image](https://github.com/user-attachments/assets/19f53b4e-8949-4362-abc9-966bed3bbeee)
