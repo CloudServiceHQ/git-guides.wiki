@@ -45,3 +45,44 @@
 - master 브랜치는 **배포 가능한 상태**만 관리하는 브랜치
 - develop 브랜치는 **다음에 배포할 것을 개발**하는 브랜치
 - 즉 **develop 브랜치**는 통합 브랜치의 역할을 하며, ✨**평소에는 이 브랜치를 기반으로 개발을 진행**✨합니다.
+
+### 보조 브랜치
+- 보조 브랜치는 **feature 브랜치**를 말합니다.
+
+![image](https://github.com/user-attachments/assets/ae08a211-6a93-4941-9f68-83d0cfce179a)
+
+  - **가지가 뻗어나오는 곳** : develop
+  - **뻗어나갔던 가지가 다시 합쳐지는 곳** : develop
+  - **이름 설정**
+    - `feature/` + [기능명], ✨**반드시 feature 브랜치명의 prefix는 `feature/`로 시작**해야합니다.
+    - feature 브랜치명은 ✨**소문자를 사용**하여 작성합니다.
+    - 단어별 구분을 위해 ✨**하이픈(`-`)을 사용**합니다.
+    - 전혀 ✨ **의미를 알 수 없는 브랜치명은 사용하지 않습니다.**
+    - 개발자 본인만 인지하고 있는 축약어라면 사용하지 않고, ✨**가능한 풀네임을 사용**합니다.
+    - `master`, `develop`, `release-*`, `hotfix-*`와 같은 이름은 사용할 수 없습니다.
+
+       _나쁜 예_
+       ```java
+       // 잘못된 prefix
+       Feature/common-button-component
+
+       // 대문자 사용
+       feature/Common-Button-Component
+
+      // 단어별 구분 X
+      feature/commonbuttoncomponent
+
+      // 의미를 알 수 없음
+      feature/branch-v1
+      feature/temp
+
+      // 축약 
+      feature/tbl-compo
+      ```  
+
+       _좋은 예_
+       ```java
+       feature/common-button-component
+       feature/table-component
+      ```  
+  
