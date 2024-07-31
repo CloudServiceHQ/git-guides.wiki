@@ -161,4 +161,30 @@
 <br/>
 
 # Git 브랜치 Naming 규칙
+- 팀에서 작업할 때 일관된 `Git 브랜치 Naming 규칙`은 특정 브랜치에서 수행된 작업에 대한 명확성을 제공합니다.
 
+<br/>
+
+## 브랜치 목적에 따라 `Prefix` 지정
+### ✨ 기능
+- 새로운 기능을 개발할 때 사용한다.
+- `Prefix`를 `feature/`로 지정한다.
+
+_좋은 예_
+```java
+feature/login-page
+```  
+
+<br />
+
+### 🐞 버그 수정
+- 코드의 버그를 수정할 때 사용한다.
+- `Prefix`를 `bugfix/`로 지정한다.
+
+_좋은 예_
+```java
+bugfix/axios-config
+```  
+
+<br />
+### 핫픽스 브랜치(hotfix branch)
