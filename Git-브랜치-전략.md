@@ -17,9 +17,10 @@
 <br/>
 
 # Git-Flow 전략
-> 클라우드 서비스 본부는 Git-Flow 전략은 채택하여 사용하고 있습니다.
 ![image](https://github.com/user-attachments/assets/cb216c6b-ae1e-4393-9326-c031e91aa712)
-> Git-Flow를 가장 잘 나타내고 있는 대표 이미지입니다.
+> 클라우드 서비스 본부는 Git-Flow 전략은 채택하여 사용하고 있습니다.
+
+
 - 기본적인 가지의 이름은 아래의 5가지로 구분하곤 합니다.
 - **feature > develop > release > hotfix > master**
 - 5가지 중, **항시 유지되는 메인 브랜치 master, develop** 2가지와 **merge가 되면 사라지는 보조 브랜치 feature, release, hotfix** 3가지로 구성됩니다.
