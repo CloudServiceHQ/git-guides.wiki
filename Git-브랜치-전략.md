@@ -29,7 +29,7 @@
 
 ## Git-Flow 브랜치 구조
 ![image](https://github.com/user-attachments/assets/ef998e68-883f-427e-925b-fd9e74c7b8b8)
-- **master** : 운영(PROD) 서버에 제품으로 **출시**되는 브랜치
+- **master** : 라이브 서버에 제품으로 **출시**되는 브랜치
 - **develop** : 다음 출시 버전을 대비하여 **개발**하는 브랜치
 - **feature** : **추가 기능** 개발 브랜치. develop 브랜치에 들어간다.
 - **release** : **다음 버전** 출시를 준비하는 브랜치. develop 브랜치를 release 브랜치로 옮긴 후 QA, 테스트를 진행하고 master 브랜치로 합친다.
@@ -134,5 +134,13 @@
 - 나머지 feature, release, hotfix 브랜치는 사용하지 않는다면 지우더라도 오류가 발생하지 않기 때문에 깔끔한 프로젝트 진행을 위해 master와 develop 브랜치에 merge되면 지워집니다.
   - 지워진 가지를 다시 활용해야 할 상황이 왔을 때 다시 만듭니다.
 - **대부분의 작업은 develop에서 취합한다 생각**하면 되며 테스트를 통해 정말 확실하게 더 이상 변동사항이 없다 싶을 때 master로의 병합을 진행하게 됩니다.
-- master가 아닌 가지들은 master의 변동사항을 꾸준히 주시해야 합니다.
 
+<br/>
+
+### 1. 신규 기능 개발
+![image](https://github.com/user-attachments/assets/98d9ecbe-b152-4d63-bc1d-46632e410ed9)
+1. 개발자는 **develop 브랜치**로부터 본인이 신규 개발할 기능을 위한 **feature 브랜치**를 생성합니다.
+2. **feature 브랜치**에서 기능을 완성하면 **develop 브랜치**에 merge를 진행하게 됩니다.
+
+### 2. 라이브 서버로 배포
+![image](https://github.com/user-attachments/assets/99826251-f575-4f55-9ed0-d51b6b8502fc)
