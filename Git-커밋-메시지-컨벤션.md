@@ -142,5 +142,10 @@ git commit
 > Wiki 문서를 참고하여 글로벌 커밋 템플릿을 적용합니다.
 
 <br />
-### 1. `Git config`에 글로벌 커밋 템플릿 적용
+
+### 2. 소스 제어
+![image](https://github.com/user-attachments/assets/ff12ec53-33d0-428a-acdd-724921d61157)
+
+#### 2.1. 좌측 소스 제어 > 커밋 
+#### 2.2. `COMMIT_EDITMSG` 파일에 커밋 메시지 작성
 
