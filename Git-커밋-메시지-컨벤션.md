@@ -115,4 +115,8 @@ git commit
 4. File > Settings 검색창에 `Commit Message Template` 입력
 5. Tools > Commit Message Template에서 `Load Template File` 버튼 클릭
 6. 우측 폴더 아이콘을 클릭하여 `.gitmessage.txt` 파일이 있는 경로 찾기
-7. OK 버튼 클릭 수 Apply 적용
+7. OK 버튼 클릭 후 Apply 적용
+8. IntelliJ 재시작
+
+![image](https://github.com/user-attachments/assets/a306b7b6-79b9-4c1f-92a9-354bd20cb80b)
+
