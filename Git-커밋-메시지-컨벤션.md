@@ -72,4 +72,16 @@
 
 ## Git 커밋 메시지 템플릿 적용 방법
 ### 1. `.git` 폴더가 있는 위치에 `.gitmessage.txt` 파일 생성
+- ✨ **반드시 `.gitmessage.txt` 이름으로 생성**해야 합니다.
+- 위에 있는 Git 커밋 메시지 템플릿을 복사하여 붙여넣습니다.
 
+![image](https://github.com/user-attachments/assets/68a86c5d-4320-4d33-9353-1e87a16cf0b6)
+
+<br/>
+
+### 2. 커밋 메시지 템플릿 설정
+- 아래 명령어를 터미널에 입력합니다.
+
+```bash
+git config --global commit.template .gitmessage.txt
+```
