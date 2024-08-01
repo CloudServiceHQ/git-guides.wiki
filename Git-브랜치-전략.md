@@ -222,6 +222,42 @@ docs/git-flow
 
 <br />
 
-## 브랜치명은 영문 소문자/숫자로 구성
-- 브랜치명은 소문자를 사용한다.
-- 
+## 브랜치명은 영어 소문자/숫자만 허용
+- 브랜치명에는 영어 소문자와 숫자만을 사용한다. 
+- 단어 사이의 구분을 위하여 하이픈(`-`)을 사용한다.
+- 릴리즈 브랜치명인 경우 마침표(`.`)사용이 가능하다.
+- 정규표현식 `[a-z0-9-.]`에 부합해야 한다.
+
+_나쁜 예_
+```java
+// 대문자 사용
+feature/Common-Button-Component
+
+// 단어별 구분 X
+feature/commonbuttoncomponent
+
+
+// 언더 스코어 사용
+feature/common_button-component
+```  
+
+_좋은 예_
+```java
+feature/common-button-component
+release/v1.0.1
+```
+
+<br />
+
+## 연속 하이픈 사용 금지
+- 브랜치명에 연속해서 하이픈을 사용하지 않는다.
+
+_나쁜 예_
+```java
+feature/custom---alert
+```
+
+_좋은 예_
+```java
+feature/custom-alert
+```
