@@ -70,7 +70,8 @@
 
 <br/>
 
-## `Git config` Git 커밋 메시지 템플릿 적용 방법
+## `Git config`에 글로벌 커밋 템플릿 적용 방법
+> 하위 설명은 `IntelliJ` IDE로 설명하였으나 `VSCode` IDE도 설정 방법이 동일합니다.
 ### 1. `.git` 폴더가 있는 위치에 `.gitmessage.txt` 파일 생성
 - ✨ **반드시 `.gitmessage.txt` 이름으로 생성**해야 합니다.
 - 위에 있는 Git 커밋 메시지 템플릿을 복사하여 붙여넣습니다.
@@ -126,3 +127,14 @@ git commit
 ![image](https://github.com/user-attachments/assets/a306b7b6-79b9-4c1f-92a9-354bd20cb80b)
 #### 3.1. IntelliJ 재시작
 #### 3.2. IntelliJ에서 커밋 시 템플릿 적용 결과 확인
+
+<br />
+
+## ✔ **VSCode** Git 커밋 템플릿 적용 방법
+> VSCode에서 Git 커밋 템플릿을 적용하는 순서는 아래와 같습니다.
+
+### 1. `Git config`에 글로벌 커밋 템플릿 적용
+#### 1.1. [`Git config` 글로벌 커밋 템플릿 적용 방법](https://github.com/CloudServiceHQ/git-guides/wiki/Git-%EC%BB%A4%EB%B0%8B-%EB%A9%94%EC%8B%9C%EC%A7%80-%EC%BB%A8%EB%B2%A4%EC%85%98/_edit#git-config-%EA%B8%80%EB%A1%9C%EB%B2%8C-%EC%BB%A4%EB%B0%8B-%ED%85%9C%ED%94%8C%EB%A6%BF-%EC%A0%81%EC%9A%A9-%EB%B0%A9%EB%B2%95) 
+
+<br />
+
