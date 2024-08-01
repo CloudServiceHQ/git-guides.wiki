@@ -103,20 +103,26 @@ git commit
 <br/> 
 
 ## ✔ **IntelliJ** Git 커밋 템플릿 적용 방법
-![image](https://github.com/user-attachments/assets/2853da55-f6b4-4600-8854-ed651ae98dda)
 > IntelliJ에서 Git 커밋 템플릿을 적용하는 순서는 아래와 같습니다.
 
-1. File > Settings 검색창에 `plugins` 입력
-2. Plugins 검색창에 `Commit Message Template` 입력
-3. 가장 최상단에 검색된 플러그인 Install 후 Apply 적용
+### 1. `Commit Message Template` 플러그인 설치 및 적용
+![image](https://github.com/user-attachments/assets/2853da55-f6b4-4600-8854-ed651ae98dda)
+#### 1.1. File > Settings 검색창에 `plugins` 입력
+#### 1.2. Plugins 검색창에 `Commit Message Template` 입력
+#### 1.3. 가장 최상단에 검색된 플러그인 Install 후 Apply 적용
 
+<br />
+
+### 2. `.gitmessage.txt` 템플릿 파일 적용
 ![image](https://github.com/user-attachments/assets/c5f40ee1-da12-4f7c-a088-07213d26f464)
+#### 2.1. File > Settings 검색창에 `Commit Message Template` 입력
+#### 2.2. Tools > Commit Message Template에서 `Load Template File` 버튼 클릭
+#### 2.3. 우측 폴더 아이콘을 클릭하여 `.gitmessage.txt` 파일이 있는 경로 찾기
+#### 2.4. OK 버튼 클릭 후 Apply 적용
 
-4. File > Settings 검색창에 `Commit Message Template` 입력
-5. Tools > Commit Message Template에서 `Load Template File` 버튼 클릭
-6. 우측 폴더 아이콘을 클릭하여 `.gitmessage.txt` 파일이 있는 경로 찾기
-7. OK 버튼 클릭 후 Apply 적용
-8. IntelliJ 재시작
+<br />
 
+### 3. 결과 확인
 ![image](https://github.com/user-attachments/assets/a306b7b6-79b9-4c1f-92a9-354bd20cb80b)
-
+#### 3.1. IntelliJ 재시작
+#### 3.2. IntelliJ에서 커밋 시 템플릿 적용 결과 확인
