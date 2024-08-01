@@ -148,4 +148,13 @@ git commit
 
 #### 2.1. 좌측 소스 제어 > 커밋 
 #### 2.2. `COMMIT_EDITMSG` 파일에 커밋 메시지 작성
+#### 2.3. 커밋 메시지 작성 후 `COMMIT_EDITMSG` 창 닫기
+
+<br />
+
+### 3. 결과 확인
+![image](https://github.com/user-attachments/assets/90e535ab-7b1f-49ff-8bf3-cff8b998a460)
+
+#### 3.1. `COMMIT_EDITMSG` 창이 닫히면 자동 커밋
+
 
