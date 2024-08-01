@@ -53,41 +53,7 @@
 
 - **가지가 뻗어나오는 곳** : develop
 - **뻗어나갔던 가지가 다시 합쳐지는 곳** : develop
-- **이름 설정**
-  - `feature/` + [기능명], ✨**반드시 feature 브랜치명의 prefix는 `feature/`로 시작**해야합니다.
-  - feature 브랜치명은 ✨**소문자를 사용**하여 작성합니다.
-  - 단어별 구분을 위해 ✨**하이픈(`-`)을 사용**합니다. 언더스코어(`_`)를 섞지 않습니다.
-  - 전혀 ✨ **의미를 알 수 없는 브랜치명은 사용하지 않습니다.**
-  - 개발자 본인만 인지하고 있는 축약어라면 사용하지 않고, ✨**가능한 풀네임을 사용**합니다.
-  - `master`, `develop`, `release-*`, `hotfix-*`와 같은 이름은 사용할 수 없습니다.
 
-     _나쁜 예_
-     ```java
-     // 잘못된 prefix
-     Feature/common-button-component
-
-     // 대문자 사용
-     feature/Common-Button-Component
-
-     // 단어별 구분 X
-     feature/commonbuttoncomponent
-
-     // 언더 스코어 사용
-     feature/common_button-component
-
-     // 의미를 알 수 없음
-     feature/branch-v1
-     feature/temp
-
-     // 축약 
-     feature/tbl-compo
-     ```  
-
-       _좋은 예_
-       ```java
-       feature/common-button-component
-       feature/table-component
-      ```  
 > 📌 **새로운 기능을 추가할 때 주로 사용하는 가지**입니다.  
   📌 **develop 브랜치에는 기존에 잘 작동하는 개발코드**가 담겨있으며, **보조 브랜치는 새로 변경될 개발코드를 분리하고 각각 보존하는 역할**을 합니다.  
   📌 즉, 보조 브랜치는 **기능을 다 완성할 때까지 유지하고, 다 완성되면 develop 브랜치로 merge 하고 결과가 좋지 못하면 버리는 방향**을 취합니다.  
@@ -102,8 +68,8 @@
 
 - **가지가 뻗어나오는 곳** : develop
 - **뻗어나갔던 가지가 다시 합쳐지는 곳** : develop, master
-- **이름 설정** : release-*
 - 새로운 **제품을 배포**하고자 할 때 사용하는 가지입니다.
+
 > 📌 develop 브랜치에 버전에 포함되는 기능이 merge 되었다면 QA를 위해 develop 브랜치에서부터 release 브랜치를 생성합니다.  
   📌 **배포가 가능한 상태가 되면 master 브랜치로 병합**시키고, **출시된 master 브랜치에 버전 태그(ex. v1.0, v0.2)를 추가**합니다.  
   📌 release 브랜치에서 기능을 점검하여 발견한 버그 수정 사항은 develop 브랜치에도 적용해줘야 합니다.  
@@ -118,7 +84,6 @@
 
 - **가지가 뻗어나오는 곳** : master
 - **뻗어나갔던 가지가 다시 합쳐지는 곳** : develop, master
-- **이름 설정** : hotfix-*
 - 제품에서 버그가 발생했을 경우에는 처리를 위해 이 가지로 해당 정보들을 모아줍니다. 
 - 버그에 대한 수정이 완료된 후에는 develop, master에 곧장 반영해주며 tag를 통해 관련 정보를 기록해둡니다.
 
@@ -224,7 +189,7 @@ docs/git-flow
 
 ## 브랜치명은 영어 소문자/숫자만 허용
 - 브랜치명에는 영어 소문자와 숫자만을 사용한다. 
-- 단어 사이의 구분을 위하여 하이픈(`-`)을 사용한다.
+- 단어 사이의 구분을 위하여 하이픈(`-`)을 사용하며 언더스코어(`_`)를 섞지 않는다.
 - 릴리즈 브랜치명인 경우 마침표(`.`)사용이 가능하다.
 - 정규표현식 `[a-z0-9-.]`에 부합해야 한다.
 
@@ -235,7 +200,6 @@ feature/Common-Button-Component
 
 // 단어별 구분 X
 feature/commonbuttoncomponent
-
 
 // 언더 스코어 사용
 feature/common_button-component
@@ -250,7 +214,7 @@ release/v1.0.1
 <br />
 
 ## 연속 하이픈 사용 금지
-- 브랜치명에 연속해서 하이픈을 사용하지 않는다.
+- 브랜치명에 연속해서 하이픈(`-`)을 사용하지 않는다.
 
 _나쁜 예_
 ```java
@@ -260,4 +224,53 @@ feature/custom---alert
 _좋은 예_
 ```java
 feature/custom-alert
+```
+
+<br />
+
+## 후행 하이픈 사용 금지
+- 브랜치명은 하이픈(`-`)으로 끝내지 않는다.
+
+_나쁜 예_
+```java
+feature/custom-alert-
+```
+
+_좋은 예_
+```java
+feature/custom-alert
+```
+
+<br />
+
+## 의미를 알 수 없는 브랜치명 사용 금지
+- 전혀 의미를 알 수 없는 브랜치명을 사용하지 않는다.
+- 브랜치명만 보아도 어떠한 feature, bugfix, hotfix 등인지 알 수 있어야 한다.
+
+_나쁜 예_
+```java
+feature/temp
+feature/temp-branch
+bugfix/critical-bug
+```
+
+_좋은 예_
+```java
+feature/custom-alert
+bugfix/login-page-routing
+```
+
+<br />
+
+## 축약어 사용 금지
+- 브랜치명은 설명적이고 간결해야하나 본인만 인지하고 있는 축약어라면 사용하지 않고 가능한 풀네임을 사용한다.
+
+_나쁜 예_
+```java
+feature/tbl-compo
+```
+
+_좋은 예_
+```java
+feature/table-component
 ```
