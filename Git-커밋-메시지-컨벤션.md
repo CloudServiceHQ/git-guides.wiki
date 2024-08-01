@@ -99,3 +99,5 @@ git commit
 ```bash
 :q!
 ```
+
+<br/> ✔ Intellij Git 커밋 템플릿 적용 방법
