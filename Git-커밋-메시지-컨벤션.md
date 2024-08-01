@@ -66,3 +66,10 @@
 #   Related to   : 해당 커밋에 관련된 이슈번호 (아직 해결되지 않은 경우)
 #   ex) Fixes: #47 Related to: #32, #21
 ```
+
+
+<br/>
+
+## Git 커밋 메시지 템플릿 적용 방법
+### 1. `.git` 폴더가 있는 위치에 `.gitmessage.txt` 파일 생성
+
