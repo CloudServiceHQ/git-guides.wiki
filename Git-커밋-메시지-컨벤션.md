@@ -75,7 +75,7 @@
 - ✨ **반드시 `.gitmessage.txt` 이름으로 생성**해야 합니다.
 - 위에 있는 Git 커밋 메시지 템플릿을 복사하여 붙여넣습니다.
 
-![image](https://github.com/user-attachments/assets/68a86c5d-4320-4d33-9353-1e87a16cf0b6)
+![image](https://github.com/user-attachments/assets/338092c2-59f4-4e4b-8adf-b736d6ec47ba)
 
 <br/>
 
@@ -84,4 +84,18 @@
 
 ```bash
 git config --global commit.template .gitmessage.txt
+```
+
+- 올바르게 설정이 완료되었다면 아래 명령어를 터미널에 입력했을 때 지정한 파일이 `vi`로 나옵니다.
+
+```bash
+git commit
+```
+
+![image](https://github.com/user-attachments/assets/6a2a2d8d-483a-4ac1-a593-0ed9926be9e2)
+
+- 아래 명령어를 입력하여 `vi`를 빠져나갑니다.
+
+```bash
+:q!
 ```
