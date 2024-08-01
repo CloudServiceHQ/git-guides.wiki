@@ -107,7 +107,7 @@ git commit
 > IntelliJ에서 Git 커밋 템플릿을 적용하는 순서는 아래와 같습니다.
 
 ### 1. `Git config`에 글로벌 커밋 템플릿 적용
-#### 1.1. [`Git config` 글로벌 커밋 템플릿 적용 방법](https://github.com/CloudServiceHQ/git-guides/wiki/Git-%EC%BB%A4%EB%B0%8B-%EB%A9%94%EC%8B%9C%EC%A7%80-%EC%BB%A8%EB%B2%A4%EC%85%98/_edit#git-config%EC%97%90-%EA%B8%80%EB%A1%9C%EB%B2%8C-%EC%BB%A4%EB%B0%8B-%ED%85%9C%ED%94%8C%EB%A6%BF-%EC%A0%81%EC%9A%A9-%EB%B0%A9%EB%B2%95) 
+#### 1.1. [`Git config` 글로벌 커밋 템플릿 적용 방법](#git-config에-글로벌-커밋-템플릿-적용-방법)
 > Wiki 문서를 참고하여 글로벌 커밋 템플릿을 적용합니다.
 
 ### 2. `Commit Message Template` 플러그인 설치 및 적용
@@ -138,8 +138,9 @@ git commit
 > VSCode에서 Git 커밋 템플릿을 적용하는 순서는 아래와 같습니다.
 
 ### 1. `Git config`에 글로벌 커밋 템플릿 적용
-#### 1.1. [`Git config` 글로벌 커밋 템플릿 적용 방법](https://github.com/CloudServiceHQ/git-guides/wiki/Git-%EC%BB%A4%EB%B0%8B-%EB%A9%94%EC%8B%9C%EC%A7%80-%EC%BB%A8%EB%B2%A4%EC%85%98/_edit#git-config%EC%97%90-%EA%B8%80%EB%A1%9C%EB%B2%8C-%EC%BB%A4%EB%B0%8B-%ED%85%9C%ED%94%8C%EB%A6%BF-%EC%A0%81%EC%9A%A9-%EB%B0%A9%EB%B2%95) 
+#### 1.1. [`Git config` 글로벌 커밋 템플릿 적용 방법](#git-config에-글로벌-커밋-템플릿-적용-방법)
 > Wiki 문서를 참고하여 글로벌 커밋 템플릿을 적용합니다.
 
 <br />
+### 1. `Git config`에 글로벌 커밋 템플릿 적용
 
